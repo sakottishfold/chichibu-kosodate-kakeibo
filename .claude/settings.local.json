@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.anthropic.com)",
+      "Bash(npm uninstall:*)",
+      "Bash(rm:*)",
+      "Bash(npm install:*)",
+      "Bash(npx:*)",
+      "Bash(npm run format:*)",
+      "Bash(npm run lint)",
+      "Bash(npm run lint:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(find:*)",
+      "Bash(mv:*)",
+      "Bash(tree:*)",
+      "WebFetch(domain:authjs.dev)",
+      "Bash(npm run check:*)",
+      "Bash(npm run build:*)",
+      "Bash(pkill:*)",
+      "Bash(chmod:*)",
+      "Bash(ls:*)",
+      "Bash(supabase:*)",
+      "Bash(docker:*)",
+      "Bash(open:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  }
+}
